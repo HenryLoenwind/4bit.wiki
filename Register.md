@@ -5,7 +5,7 @@ The CPU has 16 registers, R00 to R15. A number of them have special aliases:
 * R00: ACC, LOS
 * R07: ADR0
 * R08: ADR1
-* R09: STS
+* R09: [[STS|STS Register]]
 * R10: R0A, UP
 * R11: R0B, DOWN
 * R12: R0C, NORTH
