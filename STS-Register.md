@@ -19,3 +19,5 @@ The following opcodes set the greater-than, equal, less-than and zero bits accor
 The following opcodes read the STS register:
 
 * jmp
+
+Note: The STS register can be read and written to like any other register, too. However, the STS bits are set after a new value is written.
