@@ -9,7 +9,7 @@ The STS (status) register is automatically set by the CPU when it executes certa
 
 The following opcodes set the overflow, underflow and zero bits according to the value that is put into a register (note that not all of them can set all 3 bits, e.g. a ldn cannot over- or underflow):
 
-* add, sub, mul, div, and, orr, xor
+* add, sub, mul, div, and, orr, xor, zro
 * ldn, ldm, mvr, mva
 
 The following opcodes set the greater-than, equal, less-than and zero bits according to the comparison:
