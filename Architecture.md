@@ -12,5 +12,7 @@ The program memory is read-only. It cannot be addressed by opcodes directly, onl
 
 The data memory can be read and written freely. Depending on the environment, less than the maximum of 256 nibbles may be available. The data memory is zeroed at program start.
 
-All registers may be hardware-mapped.
+All registers may be hardware-mapped. Registers that are not mapped, start with a value of 0 at program start.
+
+The instruction pointer can only be manipulated with the jmp instruction. It cannot be read.
 
